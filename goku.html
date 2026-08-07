@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Saga de Dragon Ball Z</title>
+    <style>
+        /* Cores Padrão de Dragon Ball Z */
+        :root {
+            --dbz-orange: #ff6600;
+            --dbz-dark-orange: #e65c00;
+            --dbz-blue: #003366;
+            --dbz-yellow: #ffcc00;
+            --dbz-bg: #121212;
+            --dbz-card-bg: #1e1e1e;
+            --text-light: #f4f4f4;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--dbz-bg);
+            color: var(--text-light);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        /* Cabeçalho */
+        header {
+            background: linear-gradient(135deg, var(--dbz-orange), var(--dbz-dark-orange));
+            color: white;
+            text-align: center;
+            padding: 2rem 1rem;
+            border-bottom: 5px solid var(--dbz-yellow);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+        }
+
+        header h1 {
+            font-size: 3rem;
+            margin: 0;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            text-shadow: 3px 3px 0px var(--dbz-blue);
+        }
+
+        header p {
+            font-size: 1.2rem;
+            margin-top: 0.5rem;
+            color: var(--dbz-yellow);
+            font-weight: bold;
+        }
+
+        /* Layout Principal */
+        .container {
+            max-width: 900px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        /* Cards das Sagas */
+        .saga-card {
+            background-color: var(--dbz-card-bg);
+            border-left: 6px solid var(--dbz-orange);
+            border-radius: 8px;
+            margin-bottom: 2.5rem;
+            padding: 1.5rem;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+            transition: transform 0.2s;
+        }
+
+        .saga-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .saga-card h2 {
+            color: var(--dbz-yellow);
+            border-bottom: 2px solid var(--dbz-blue);
+            padding-bottom: 0.5rem;
+            margin-top: 0;
+        }
+
+        /* Imagens */
+        .saga-image {
+            width: 100%;
+            max-height: 400px;
+            object-fit: cover;
+            border-radius: 6px;
+            margin: 1rem 0;
+            border: 2px solid var(--dbz-yellow);
+        }
+
+        /* Rodapé */
+        footer {
+            background-color: var(--dbz-blue);
+            color: var(--text-light);
+            text-align: center;
+            padding: 1.5rem;
+            margin-top: 3rem;
+            border-top: 4px solid var(--dbz-orange);
+        }
+
+        footer p {
+            margin: 0;
+        }
+
+        /* Destaques de texto */
+        .highlight {
+            color: var(--dbz-orange);
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Dragon Ball Z</h1>
+        <p>A História Lendária dos Guerreiros Z</p>
+    </header>
+
+    <div class="container">
+
+        <div class="saga-card">
+            <h2>O Início de Uma Nova Era</h2>
+            <img class="saga-image" src="https://placehold.co/800x400/ff6600/ffffff?text=Dragon+Ball+Z" alt="Dragon Ball Z Logo">
+            <p>
+                Dragon Ball Z continua as aventuras de <span class="highlight">Goku</span> na vida adulta, enquanto ele defende a Terra ao lado de seus amigos (os Guerreiros Z) contra ameaças extraterrestres, androides e seres místicos incrivelmente poderosos.
+            </p>
+        </div>
+
+        <div class="saga-card">
+            <h2>1. A Saga dos Saiyajins</h2>
+            <img class="saga-image" src="https://placehold.co/800x400/003366/ffcc00?text=Saga+Saiyajin+-+Goku+vs+Vegeta" alt="Saga Saiyajin">
+            <p>
+                A história começa cinco anos após o fim do Dragon Ball original. Goku agora é pai de <span class="highlight">Gohan</span>. A paz é interrompida pela chegada de Raditz, que revela que Goku é, na verdade, um alienígena da raça <strong>Saiyajin</strong> chamado Kakarotto.
+            </p>
+            <p>
+                Após a morte de Raditz, dois Saiyajins ainda mais poderosos, <span class="highlight">Nappa e Vegeta</span>, chegam à Terra. Essa batalha custa a vida de vários guerreiros, mas estabelece a rivalidade lendária entre Goku e o Príncipe dos Saiyajins, Vegeta.
+            </p>
+        </div>
+
+        <div class="saga-card">
+            <h2>2. A Saga de Freeza</h2>
+            <img class="saga-image" src="https://placehold.co/800x400/ff6600/003366?text=Saga+Freeza+-+Super+Saiyajin" alt="Saga Freeza">
+            <p>
+                Para ressuscitar seus amigos mortos, Gohan, Kuririn e Bulma viajam até o planeta <span class="highlight">Namekusei</span> em busca das Esferas do Dragão originais. Lá, eles encontram o imperador do universo, <strong>Freeza</strong>.
+            </p>
+            <p>
+                Esta saga culmina em uma das batalhas mais icônicas da história dos animes. A morte de Kuririn desperta uma fúria ancestral em Goku, fazendo-o se transformar no lendário <span class="highlight">Super Saiyajin</span> pela primeira vez.
+            </p>
+        </div>
+
+        <div class="saga-card">
+            <h2>3. A Saga dos Androides e Cell</h2>
+            <img class="saga-image" src="https://placehold.co/800x400/003366/ffffff?text=Saga+Cell+-+Gohan+Super+Saiyajin+2" alt="Saga Cell">
+            <p>
+                Um jovem misterioso vindo do futuro, <span class="highlight">Trunks</span>, alerta os Guerreiros Z sobre a ameaça dos Androides criados pelo Dr. Gero, da antiga Força Red Ribbon.
+            </p>
+            <p>
+                No entanto, a verdadeira ameaça surge na forma de <span class="highlight">Cell</span>, uma bio-criatura perfeita que organiza um torneio de artes marciais para decidir o destino da Terra. É nesta saga que Gohan alcança o nível de Super Saiyajin 2 e derrota o vilão com um inesquecível Kamehameha Pai e Filho.
+            </p>
+        </div>
+
+        <div class="saga-card">
+            <h2>4. A Saga de Majin Boo</h2>
+            <img class="saga-image" src="https://placehold.co/800x400/ffcc00/121212?text=Saga+Majin+Boo+-+Genki+Dama" alt="Saga Majin Boo">
+            <p>
+                Anos após a derrota de Cell, o mago Babidi desperta uma antiga e terrível criatura cor-de-rosa chamada <span class="highlight">Majin Boo</span>. O monstro possui um poder avassalador e a capacidade de transformar pessoas em doces.
+            </p>
+            <p>
+                A história apresenta novas mecânicas como a <strong>Fusão</strong> (Gotenks e Vegetto) e a transformação do Super Saiyajin 3. No fim, a humanidade unida envia sua energia para Goku criar a maior <span class="highlight">Genki Dama</span> de todas, destruindo definitivamente a ameaça de Kid Boo.
+            </p>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>Desenvolvido para fãs de Dragon Ball Z | "Oi, eu sou o Goku!"</p>
+    </footer>
+
+</body>
+</html>
